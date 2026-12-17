@@ -55,7 +55,6 @@ modules:
         - android-tools
         - vlc-gui-qt
         - vlc-plugins-all
-        - https://www.gitkraken.com/download/linux-rpm
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
