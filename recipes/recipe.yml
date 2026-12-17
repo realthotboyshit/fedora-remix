@@ -37,7 +37,6 @@ modules:
 
   - type: dnf
     repos:
-      cleanup: true
       enable:
         - fedora-cisco-openh264
       files:
