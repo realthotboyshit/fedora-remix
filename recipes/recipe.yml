@@ -45,7 +45,7 @@ modules:
         - atim/starship
       nonfree: rpmfusion
     install:
-      skip-unavailable: false
+      skip-unavailable: true
       packages:
         - micro
         - starship
@@ -55,7 +55,7 @@ modules:
         - android-tools
         - vlc-gui-qt
         - vlc-plugins-all
-        - https://github.com/shiftkey/desktop/releases/download/release-3.4.13-linux1/GitHubDesktop-linux-armv7l-3.4.13-linux1.rpm
+        - https://www.gitkraken.com/download/linux-rpm
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
